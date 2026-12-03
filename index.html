@@ -303,6 +303,7 @@ tr.adset-row .idle-note { display: inline; margin-left: .4rem; }
   <button class="tab-btn" data-tab="youtube">YouTube</button>
   <button class="tab-btn" data-tab="overview">Přehled po kampaních</button>
   <button class="tab-btn" data-tab="finance">Finance</button>
+  <button class="tab-btn" data-tab="chatgpt">ChatGPT Ads</button>
 </nav>
 
 <!-- ═══ SOUHRNNÝ PŘEHLED ═══ -->
@@ -461,6 +462,31 @@ tr.adset-row .idle-note { display: inline; margin-left: .4rem; }
   <div id="overview-content"></div>
 </div>
 
+<!-- ═══ CHATGPT ADS ═══ -->
+<div class="tab-panel" id="tab-chatgpt">
+  <div id="chatgpt-period-note" style="font-size:.8rem;color:var(--muted);margin-bottom:1rem"></div>
+  <div class="metric-row" id="chatgpt-metrics"></div>
+  <div class="data-table-wrap" style="margin-top:1.2rem">
+    <table id="table-chatgpt">
+      <thead><tr>
+        <th>Kampaň</th>
+        <th>Značka</th>
+        <th>Cena</th>
+        <th>Zobrazení</th>
+        <th>Dosah</th>
+        <th>Frekvence</th>
+        <th>Kliky</th>
+        <th>CTR</th>
+        <th>Prům. CPC</th>
+      </tr></thead>
+      <tbody id="tbody-chatgpt"></tbody>
+    </table>
+  </div>
+  <p style="font-size:.75rem;color:var(--muted);margin-top:.8rem">
+    ⚠️ Data se aktualizují ručně z rozhraní ChatGPT Ads v souboru <code>data/chatgpt.json</code>. Filtr období se na tato data nevztahuje.
+  </p>
+</div>
+
 <!-- ═══ FINANCE ═══ -->
 <div class="tab-panel" id="tab-finance">
   <p class="finance-note">Roční rozpočty a rezervy jsou zadány ručně v <code>data/budgets.json</code>. Cena je YTD (aktuální rok).</p>
@@ -484,7 +510,7 @@ const state = {
   dateFrom: '',
   dateTo:   '',
   activeTab: 'summary',
-  data: { meta: null, gads: null, sklik: null, budgets: null, followers: null },
+  data: { meta: null, gads: null, sklik: null, budgets: null, followers: null, chatgpt: null },
 };
 
 const BRANDS  = ['FLORIA', 'NATURA', 'AGRO', 'KRISTALON', 'VITALITY KOMPLEX'];
@@ -1076,6 +1102,29 @@ updateSortHeaders();
 // ══════════════════════════════════════════════
 // TAB SWITCHING & RE-RENDER
 // ══════════════════════════════════════════════
+function renderChatGPT() {
+  const d = state.data.chatgpt;
+  const camps = (d && d.campaigns) || [];
+  document.getElementById('chatgpt-period-note').textContent =
+    d && d.period ? `Období: ${fmtDate(d.period.from)} – ${fmtDate(d.period.to)} · aktualizováno ${fmtDate(d.updated)}` : 'Data nejsou k dispozici.';
+  const sum = k => camps.reduce((s, c) => s + (c[k] || 0), 0);
+  const spend = sum('spend_czk'), impr = sum('impressions'), reach = sum('reach'), clicks = sum('clicks');
+  const ctr = impr ? clicks / impr * 100 : 0, cpc = clicks ? spend / clicks : 0, freq = reach ? impr / reach : 0;
+  const card = (l, v) => `<div class="metric-card"><div class="lbl">${l}</div><div class="val">${v}</div></div>`;
+  document.getElementById('chatgpt-metrics').innerHTML =
+    card('Cena', fmt.czk(spend)) + card('Zobrazení', fmt.num(impr)) + card('Dosah', fmt.num(reach)) +
+    card('Frekvence', freq.toFixed(2).replace('.', ',')) + card('Kliky', fmt.num(clicks)) +
+    card('CTR', fmt.pct(ctr)) + card('Prům. CPC', fmt.cpc(cpc));
+  document.getElementById('tbody-chatgpt').innerHTML = camps.map(c => {
+    const f = c.reach ? c.impressions / c.reach : 0;
+    const r = c.impressions ? c.clicks / c.impressions * 100 : 0;
+    const p = c.clicks ? c.spend_czk / c.clicks : 0;
+    return `<tr><td>${c.name}</td><td>${c.brand}</td><td>${fmt.czk(c.spend_czk)}</td>
+      <td>${fmt.num(c.impressions)}</td><td>${fmt.num(c.reach)}</td><td>${f.toFixed(2).replace('.', ',')}</td>
+      <td>${fmt.num(c.clicks)}</td><td>${fmt.pct(r)}</td><td>${fmt.cpc(p)}</td></tr>`;
+  }).join('');
+}
+
 function renderActive() {
   const tab = state.activeTab;
   if (tab === 'summary')   renderSummary();
@@ -1089,6 +1138,7 @@ function renderActive() {
   if (tab === 'youtube')   renderYouTube();
   if (tab === 'overview')  renderOverview();
   if (tab === 'finance')   renderFinance();
+  if (tab === 'chatgpt')   renderChatGPT();
 }
 
 document.querySelectorAll('.tab-btn').forEach(btn => {
@@ -1152,14 +1202,15 @@ async function loadJSON(path) {
 }
 
 async function init() {
-  const [meta, gads, sklik, budgets, followers] = await Promise.all([
+  const [meta, gads, sklik, budgets, followers, chatgpt] = await Promise.all([
     loadJSON('data/meta.json'),
     loadJSON('data/gads.json'),
     loadJSON('data/sklik.json'),
     loadJSON('data/budgets.json'),
     loadJSON('data/followers.json'),
+    loadJSON('data/chatgpt.json'),
   ]);
-  state.data = { meta, gads, sklik, budgets, followers };
+  state.data = { meta, gads, sklik, budgets, followers, chatgpt };
 
   // Výchozí období = aktuální měsíc
   const from = monthStart(), to = yesterday();
