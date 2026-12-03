@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "period": {
     "from": "2026-01-01",
-    "to": "2026-11-30"
+    "to": "2026-12-02"
   },
   "campaigns": [
     {
@@ -42892,7 +42892,7 @@
     {
       "id": "120241181602690685",
       "name": "VL | FLORIA | Příspěvky | projevený zájem | 3/26 – kopie",
-      "status": "active",
+      "status": "ended",
       "end_date": "2026-12-02",
       "objective": "OUTCOME_ENGAGEMENT",
       "result_type": "Zájem o příspěvek",
@@ -42901,7 +42901,7 @@
         {
           "id": "120250129972970685",
           "name": "WEB | FB+IG | CAROUSEL | Interiér",
-          "status": "active",
+          "status": "ended",
           "end_date": "2026-12-02",
           "period_reach": null,
           "daily": [
@@ -43100,6 +43100,20 @@
               "impressions": 3969,
               "spend_czk": 501.25,
               "results": 184
+            },
+            {
+              "date": "2026-12-01",
+              "clicks": 238,
+              "impressions": 4451,
+              "spend_czk": 543.04,
+              "results": 210
+            },
+            {
+              "date": "2026-12-02",
+              "clicks": 10,
+              "impressions": 124,
+              "spend_czk": 14.75,
+              "results": 10
             }
           ]
         },
@@ -43392,6 +43406,22 @@
           "spend_czk": 501.25,
           "results": 184,
           "cost_per_result": 2.72
+        },
+        {
+          "date": "2026-12-01",
+          "clicks": 238,
+          "impressions": 4451,
+          "spend_czk": 543.04,
+          "results": 210,
+          "cost_per_result": 2.59
+        },
+        {
+          "date": "2026-12-02",
+          "clicks": 10,
+          "impressions": 124,
+          "spend_czk": 14.75,
+          "results": 10,
+          "cost_per_result": 1.48
         }
       ]
     }
