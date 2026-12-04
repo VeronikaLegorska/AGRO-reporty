@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "period": {
     "from": "2026-01-01",
-    "to": "2026-12-02"
+    "to": "2026-12-03"
   },
   "campaigns": [
     {
@@ -458,6 +458,22 @@
       "result_type": "Zájem o příspěvek",
       "period_reach": null,
       "adsets": [
+        {
+          "id": "120250595942160685",
+          "name": "Příspěvek | engagement | FB | vlastní cílení |  tyčinkové hnojivo BIG BEAT",
+          "status": "paused",
+          "end_date": "2026-12-15",
+          "period_reach": null,
+          "daily": []
+        },
+        {
+          "id": "120250595929070685",
+          "name": "Příspěvek | engagement | IG | vlastní cílení | tyčinkové hnojivo BIG BEAT",
+          "status": "paused",
+          "end_date": "2026-12-15",
+          "period_reach": null,
+          "daily": []
+        },
         {
           "id": "120250267224240685",
           "name": "Příspěvek | engagement | IG | vlastní cílení | Smutnice | A",
