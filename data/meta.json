@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "period": {
     "from": "2026-01-01",
-    "to": "2026-12-04"
+    "to": "2026-12-05"
   },
   "campaigns": [
     {
@@ -452,7 +452,7 @@
     {
       "id": "120238623445790685",
       "name": "VL | NATURA | Příspěvky | Projevený zájem | 3/26",
-      "status": "paused",
+      "status": "active",
       "end_date": null,
       "objective": "OUTCOME_ENGAGEMENT",
       "result_type": "Zájem o příspěvek",
@@ -461,18 +461,34 @@
         {
           "id": "120250595942160685",
           "name": "Příspěvek | engagement | FB | vlastní cílení |  tyčinkové hnojivo BIG BEAT",
-          "status": "paused",
+          "status": "active",
           "end_date": "2026-12-15",
           "period_reach": null,
-          "daily": []
+          "daily": [
+            {
+              "date": "2026-12-05",
+              "clicks": 57,
+              "impressions": 1523,
+              "spend_czk": 181.95,
+              "results": 72
+            }
+          ]
         },
         {
           "id": "120250595929070685",
           "name": "Příspěvek | engagement | IG | vlastní cílení | tyčinkové hnojivo BIG BEAT",
-          "status": "paused",
+          "status": "active",
           "end_date": "2026-12-15",
           "period_reach": null,
-          "daily": []
+          "daily": [
+            {
+              "date": "2026-12-05",
+              "clicks": 0,
+              "impressions": 371,
+              "spend_czk": 177.17,
+              "results": 38
+            }
+          ]
         },
         {
           "id": "120250267224240685",
@@ -14872,6 +14888,14 @@
           "spend_czk": 1.77,
           "results": 0,
           "cost_per_result": 0
+        },
+        {
+          "date": "2026-12-05",
+          "clicks": 57,
+          "impressions": 1894,
+          "spend_czk": 359.12,
+          "results": 110,
+          "cost_per_result": 3.26
         }
       ]
     },
