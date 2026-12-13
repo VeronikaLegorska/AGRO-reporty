@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "period": {
     "from": "2026-01-01",
-    "to": "2026-12-11"
+    "to": "2026-12-12"
   },
   "campaigns": [
     {
@@ -513,6 +513,13 @@
               "impressions": 1960,
               "spend_czk": 241.31,
               "results": 64
+            },
+            {
+              "date": "2026-12-12",
+              "clicks": 54,
+              "impressions": 2099,
+              "spend_czk": 242.14,
+              "results": 48
             }
           ]
         },
@@ -571,6 +578,13 @@
               "impressions": 525,
               "spend_czk": 241.94,
               "results": 39
+            },
+            {
+              "date": "2026-12-12",
+              "clicks": 0,
+              "impressions": 446,
+              "spend_czk": 255.57,
+              "results": 45
             }
           ]
         },
@@ -15028,6 +15042,14 @@
           "spend_czk": 483.25,
           "results": 103,
           "cost_per_result": 4.69
+        },
+        {
+          "date": "2026-12-12",
+          "clicks": 54,
+          "impressions": 2545,
+          "spend_czk": 497.71,
+          "results": 93,
+          "cost_per_result": 5.35
         }
       ]
     },
