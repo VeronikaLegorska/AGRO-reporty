@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "period": {
     "from": "2026-01-01",
-    "to": "2026-12-12"
+    "to": "2026-12-13"
   },
   "campaigns": [
     {
@@ -520,6 +520,13 @@
               "impressions": 2099,
               "spend_czk": 242.14,
               "results": 48
+            },
+            {
+              "date": "2026-12-13",
+              "clicks": 60,
+              "impressions": 2266,
+              "spend_czk": 256.93,
+              "results": 57
             }
           ]
         },
@@ -585,6 +592,13 @@
               "impressions": 446,
               "spend_czk": 255.57,
               "results": 45
+            },
+            {
+              "date": "2026-12-13",
+              "clicks": 0,
+              "impressions": 494,
+              "spend_czk": 240.83,
+              "results": 34
             }
           ]
         },
@@ -15050,6 +15064,14 @@
           "spend_czk": 497.71,
           "results": 93,
           "cost_per_result": 5.35
+        },
+        {
+          "date": "2026-12-13",
+          "clicks": 60,
+          "impressions": 2760,
+          "spend_czk": 497.76,
+          "results": 91,
+          "cost_per_result": 5.47
         }
       ]
     },
@@ -37135,12 +37157,28 @@
     {
       "id": "120243713150410685",
       "name": "VL | AGRO | Příspěvky | Projevený zájem | 5/26",
-      "status": "paused",
+      "status": "active",
       "end_date": null,
       "objective": "OUTCOME_ENGAGEMENT",
       "result_type": "Zájem o příspěvek",
       "period_reach": null,
       "adsets": [
+        {
+          "id": "120250737128940685",
+          "name": "Příspěvek | engagement | IG | vlastní cílení | Vánoční stromeček",
+          "status": "active",
+          "end_date": "2026-12-22",
+          "period_reach": null,
+          "daily": []
+        },
+        {
+          "id": "120250737115210685",
+          "name": "Příspěvek | engagement | FB | vlastní cílení | Výživa na stromeček",
+          "status": "active",
+          "end_date": "2026-12-22",
+          "period_reach": null,
+          "daily": []
+        },
         {
           "id": "120249714906670685",
           "name": "Příspěvek | engagement | FB | vlastní cílení | Mech-stop",
