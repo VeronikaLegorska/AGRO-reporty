@@ -2,7 +2,7 @@
   "updated": "2026-12-16",
   "period": {
     "from": "2026-01-01",
-    "to": "2026-12-14"
+    "to": "2026-12-15"
   },
   "campaigns": [
     {
@@ -452,7 +452,7 @@
     {
       "id": "120238623445790685",
       "name": "VL | NATURA | Příspěvky | Projevený zájem | 3/26",
-      "status": "active",
+      "status": "paused",
       "end_date": null,
       "objective": "OUTCOME_ENGAGEMENT",
       "result_type": "Zájem o příspěvek",
@@ -461,7 +461,7 @@
         {
           "id": "120250595942160685",
           "name": "Příspěvek | engagement | FB | vlastní cílení |  tyčinkové hnojivo BIG BEAT",
-          "status": "active",
+          "status": "ended",
           "end_date": "2026-12-15",
           "period_reach": null,
           "daily": [
@@ -534,13 +534,20 @@
               "impressions": 1388,
               "spend_czk": 181.65,
               "results": 43
+            },
+            {
+              "date": "2026-12-15",
+              "clicks": 27,
+              "impressions": 1126,
+              "spend_czk": 155.0,
+              "results": 24
             }
           ]
         },
         {
           "id": "120250595929070685",
           "name": "Příspěvek | engagement | IG | vlastní cílení | tyčinkové hnojivo BIG BEAT",
-          "status": "active",
+          "status": "ended",
           "end_date": "2026-12-15",
           "period_reach": null,
           "daily": [
@@ -613,6 +620,13 @@
               "impressions": 355,
               "spend_czk": 185.78,
               "results": 27
+            },
+            {
+              "date": "2026-12-15",
+              "clicks": 0,
+              "impressions": 393,
+              "spend_czk": 190.09,
+              "results": 24
             }
           ]
         },
@@ -15094,6 +15108,14 @@
           "spend_czk": 367.43,
           "results": 70,
           "cost_per_result": 5.25
+        },
+        {
+          "date": "2026-12-15",
+          "clicks": 27,
+          "impressions": 1519,
+          "spend_czk": 345.09,
+          "results": 48,
+          "cost_per_result": 7.19
         }
       ]
     },
@@ -37191,7 +37213,15 @@
           "status": "active",
           "end_date": "2026-12-20",
           "period_reach": null,
-          "daily": []
+          "daily": [
+            {
+              "date": "2026-12-15",
+              "clicks": 7,
+              "impressions": 44,
+              "spend_czk": 3.78,
+              "results": 25
+            }
+          ]
         },
         {
           "id": "120250737128940685",
@@ -37206,6 +37236,13 @@
               "impressions": 225,
               "spend_czk": 143.01,
               "results": 22
+            },
+            {
+              "date": "2026-12-15",
+              "clicks": 1,
+              "impressions": 283,
+              "spend_czk": 186.57,
+              "results": 28
             }
           ]
         },
@@ -37222,6 +37259,13 @@
               "impressions": 1007,
               "spend_czk": 115.31,
               "results": 39
+            },
+            {
+              "date": "2026-12-15",
+              "clicks": 40,
+              "impressions": 815,
+              "spend_czk": 177.99,
+              "results": 59
             }
           ]
         },
@@ -41813,6 +41857,14 @@
           "spend_czk": 258.32,
           "results": 61,
           "cost_per_result": 4.23
+        },
+        {
+          "date": "2026-12-15",
+          "clicks": 48,
+          "impressions": 1142,
+          "spend_czk": 368.34,
+          "results": 112,
+          "cost_per_result": 3.29
         }
       ]
     },
