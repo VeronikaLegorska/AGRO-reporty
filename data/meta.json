@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "period": {
     "from": "2026-01-01",
-    "to": "2026-12-13"
+    "to": "2026-12-14"
   },
   "campaigns": [
     {
@@ -527,6 +527,13 @@
               "impressions": 2266,
               "spend_czk": 256.93,
               "results": 57
+            },
+            {
+              "date": "2026-12-14",
+              "clicks": 47,
+              "impressions": 1388,
+              "spend_czk": 181.65,
+              "results": 43
             }
           ]
         },
@@ -599,6 +606,13 @@
               "impressions": 494,
               "spend_czk": 240.83,
               "results": 34
+            },
+            {
+              "date": "2026-12-14",
+              "clicks": 0,
+              "impressions": 355,
+              "spend_czk": 185.78,
+              "results": 27
             }
           ]
         },
@@ -15072,6 +15086,14 @@
           "spend_czk": 497.76,
           "results": 91,
           "cost_per_result": 5.47
+        },
+        {
+          "date": "2026-12-14",
+          "clicks": 47,
+          "impressions": 1743,
+          "spend_czk": 367.43,
+          "results": 70,
+          "cost_per_result": 5.25
         }
       ]
     },
@@ -37164,12 +37186,28 @@
       "period_reach": null,
       "adsets": [
         {
+          "id": "120250762434160685",
+          "name": "Příspěvek | engagement | FB+IG | vlastní cílení | Vánoční stromeček - reels",
+          "status": "active",
+          "end_date": "2026-12-20",
+          "period_reach": null,
+          "daily": []
+        },
+        {
           "id": "120250737128940685",
           "name": "Příspěvek | engagement | IG | vlastní cílení | Vánoční stromeček",
           "status": "active",
           "end_date": "2026-12-22",
           "period_reach": null,
-          "daily": []
+          "daily": [
+            {
+              "date": "2026-12-14",
+              "clicks": 0,
+              "impressions": 225,
+              "spend_czk": 143.01,
+              "results": 22
+            }
+          ]
         },
         {
           "id": "120250737115210685",
@@ -37177,7 +37215,15 @@
           "status": "active",
           "end_date": "2026-12-22",
           "period_reach": null,
-          "daily": []
+          "daily": [
+            {
+              "date": "2026-12-14",
+              "clicks": 31,
+              "impressions": 1007,
+              "spend_czk": 115.31,
+              "results": 39
+            }
+          ]
         },
         {
           "id": "120249714906670685",
@@ -41759,6 +41805,14 @@
           "spend_czk": 151.47,
           "results": 12,
           "cost_per_result": 12.62
+        },
+        {
+          "date": "2026-12-14",
+          "clicks": 31,
+          "impressions": 1232,
+          "spend_czk": 258.32,
+          "results": 61,
+          "cost_per_result": 4.23
         }
       ]
     },
