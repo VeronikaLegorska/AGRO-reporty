@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "period": {
     "from": "2026-01-01",
-    "to": "2026-12-15"
+    "to": "2026-12-17"
   },
   "campaigns": [
     {
@@ -37208,6 +37208,22 @@
       "period_reach": null,
       "adsets": [
         {
+          "id": "120250796471900685",
+          "name": "Příspěvek | engagement | FB | vlastní cílení | Výživa na stromeček I.",
+          "status": "active",
+          "end_date": "2026-12-25",
+          "period_reach": null,
+          "daily": []
+        },
+        {
+          "id": "120250796448760685",
+          "name": "Příspěvek | engagement | IG | vlastní cílení | Vánoční stromeček I.",
+          "status": "active",
+          "end_date": "2026-12-25",
+          "period_reach": null,
+          "daily": []
+        },
+        {
           "id": "120250762434160685",
           "name": "Příspěvek | engagement | FB+IG | vlastní cílení | Vánoční stromeček - reels",
           "status": "active",
@@ -37220,6 +37236,20 @@
               "impressions": 44,
               "spend_czk": 3.78,
               "results": 25
+            },
+            {
+              "date": "2026-12-16",
+              "clicks": 324,
+              "impressions": 5955,
+              "spend_czk": 830.93,
+              "results": 3150
+            },
+            {
+              "date": "2026-12-17",
+              "clicks": 182,
+              "impressions": 5768,
+              "spend_czk": 697.96,
+              "results": 2778
             }
           ]
         },
@@ -37243,6 +37273,20 @@
               "impressions": 283,
               "spend_czk": 186.57,
               "results": 28
+            },
+            {
+              "date": "2026-12-16",
+              "clicks": 1,
+              "impressions": 414,
+              "spend_czk": 197.37,
+              "results": 28
+            },
+            {
+              "date": "2026-12-17",
+              "clicks": 0,
+              "impressions": 272,
+              "spend_czk": 187.67,
+              "results": 23
             }
           ]
         },
@@ -37266,6 +37310,20 @@
               "impressions": 815,
               "spend_czk": 177.99,
               "results": 59
+            },
+            {
+              "date": "2026-12-16",
+              "clicks": 52,
+              "impressions": 1267,
+              "spend_czk": 192.49,
+              "results": 46
+            },
+            {
+              "date": "2026-12-17",
+              "clicks": 46,
+              "impressions": 1186,
+              "spend_czk": 158.23,
+              "results": 41
             }
           ]
         },
@@ -41865,6 +41923,22 @@
           "spend_czk": 368.34,
           "results": 112,
           "cost_per_result": 3.29
+        },
+        {
+          "date": "2026-12-16",
+          "clicks": 377,
+          "impressions": 7636,
+          "spend_czk": 1220.79,
+          "results": 3224,
+          "cost_per_result": 0.38
+        },
+        {
+          "date": "2026-12-17",
+          "clicks": 228,
+          "impressions": 7226,
+          "spend_czk": 1043.86,
+          "results": 2842,
+          "cost_per_result": 0.37
         }
       ]
     },
