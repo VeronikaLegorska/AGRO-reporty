@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "period": {
     "from": "2026-01-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
   },
   "campaigns": [
     {
@@ -37201,7 +37201,7 @@
     {
       "id": "120243713150410685",
       "name": "VL | AGRO | Příspěvky | Projevený zájem | 5/26",
-      "status": "active",
+      "status": "paused",
       "end_date": null,
       "objective": "OUTCOME_ENGAGEMENT",
       "result_type": "Zájem o příspěvek",
@@ -37210,7 +37210,7 @@
         {
           "id": "120250796471900685",
           "name": "Příspěvek | engagement | FB | vlastní cílení | Výživa na stromeček I.",
-          "status": "active",
+          "status": "ended",
           "end_date": "2026-12-25",
           "period_reach": null,
           "daily": [
@@ -37258,17 +37258,24 @@
             },
             {
               "date": "2026-12-24",
-              "clicks": 53,
+              "clicks": 54,
               "impressions": 1771,
               "spend_czk": 122.4,
-              "results": 47
+              "results": 48
+            },
+            {
+              "date": "2026-12-25",
+              "clicks": 22,
+              "impressions": 1334,
+              "spend_czk": 67.75,
+              "results": 15
             }
           ]
         },
         {
           "id": "120250796448760685",
           "name": "Příspěvek | engagement | IG | vlastní cílení | Vánoční stromeček I.",
-          "status": "active",
+          "status": "ended",
           "end_date": "2026-12-25",
           "period_reach": null,
           "daily": [
@@ -37320,6 +37327,13 @@
               "impressions": 460,
               "spend_czk": 101.77,
               "results": 16
+            },
+            {
+              "date": "2026-12-25",
+              "clicks": 0,
+              "impressions": 22,
+              "spend_czk": 2.62,
+              "results": 0
             }
           ]
         },
@@ -42181,11 +42195,19 @@
         },
         {
           "date": "2026-12-24",
-          "clicks": 53,
+          "clicks": 54,
           "impressions": 2231,
           "spend_czk": 224.17,
-          "results": 63,
-          "cost_per_result": 3.56
+          "results": 64,
+          "cost_per_result": 3.5
+        },
+        {
+          "date": "2026-12-25",
+          "clicks": 22,
+          "impressions": 1356,
+          "spend_czk": 70.37,
+          "results": 15,
+          "cost_per_result": 4.69
         }
       ]
     },
